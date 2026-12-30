@@ -74,7 +74,7 @@ export const siteContent = {
   socialLinks: [
     {
       label: 'Instagram',
-      href: 'https://www.instagram.com/kearatyx/?hl=en',
+      href: 'https://www.instagram.com/kearaaamusic/?hl=en',
       icon: 'instagram',
     },
     {
